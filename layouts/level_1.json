@@ -8,11 +8,55 @@
     "__childs": {
       "sky": {
         "__color": "#7ea2ff",
+        "__img": "sky.png",
         "__size": [
-          1,
-          1,
-          1,
-          1
+          1234,
+          768
+        ]
+      },
+      "counter": {
+        "__color": 0.979,
+        "__size": [
+          100,
+          29
+        ],
+        "__class": "counter",
+        "__text": {
+          "undefined": {
+            "__color": 0,
+            "__fontsize": 24,
+            "__lineWidth": 0,
+            "__lineColor": 0,
+            "__lineSpacing": 0,
+            "__addedLineSpacing": 0,
+            "__addedLineSpacingMultiplier": 1,
+            "__fontspacing": 0,
+            "__charw": 0,
+            "__text": "",
+            "__autoscale": false,
+            "__shader": null,
+            "__align": 1,
+            "__autowrap": false,
+            "__autodots": false,
+            "__autoRecalcOnResize": false,
+            "__dontLocalize": 0,
+            "__fontface": "Roboto_Thin",
+            "__safeFontFace": "Arial, Helvetica, sans-serif",
+            "__lineAlpha": 1,
+            "__italic": false,
+            "__smallCaps": false,
+            "__fontWeight": 0,
+            "__gradient": 0,
+            "__symbol_align": 1,
+            "__bbMult": 0.05,
+            "__bb_align": 0,
+            "__fontAscent": 0.6,
+            "__fontDescent": 0.4
+          }
+        },
+        "__ofs": [
+          -514,
+          -362
         ]
       },
       "userInputArea": {
@@ -56,7 +100,29 @@
           1
         ],
         "__childs": {
-          "_0": {
+          "ground": {
+            "__color": "#d6e7d4",
+            "__physics": {
+              "__isStatic": true,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "ground1.png",
+            "__size": [
+              1234,
+              211
+            ],
+            "__text": {},
+            "__ofs": [
+              1,
+              395
+            ]
+          },
+          "_1": {
             "__physics": {
               "__isStatic": false,
               "__friction": 10,
@@ -68,26 +134,9 @@
             },
             "__img": "block_1",
             "__ofs": [
-              296,
-              -16
+              297,
+              -131
             ]
-          },
-          "ground": {
-            "__color": "#296b22",
-            "__physics": {
-              "__isStatic": true,
-              "__friction": 10,
-              "__frictionAir": 1,
-              "__frictionStatic": 50,
-              "__restitution": 0,
-              "__density": 1,
-              "__bodyType": 0
-            },
-            "__size": [
-              1234,
-              211
-            ],
-            "__y": 395
           },
           "_2": {
             "__physics": {
@@ -101,8 +150,8 @@
             },
             "__img": "block_2",
             "__ofs": [
-              299,
-              86
+              297,
+              90
             ]
           },
           "_3": {
@@ -117,8 +166,8 @@
             },
             "__img": "block_3",
             "__ofs": [
-              192,
-              207
+              200,
+              209
             ]
           },
           "_4": {
@@ -133,8 +182,8 @@
             },
             "__img": "block_3",
             "__ofs": [
-              408,
-              207
+              397,
+              209
             ]
           },
           "_5": {
@@ -147,18 +196,24 @@
               "__density": 1,
               "__bodyType": 1
             },
-            "__img": "block_4",
+            "__padding": 0,
+            "__img": "block_4.png",
+            "sha": 1,
+            "sva": 1,
+            "__needScissor": false,
             "__size": [
               126,
               126
             ],
+            "__transformAnchor": false,
+            "__text": {},
             "__ofs": [
-              299,
-              223
+              296,
+              216
             ]
           },
           "wall": {
-            "__color": "#296b22",
+            "__color": "#bad5b7",
             "__physics": {
               "__isStatic": true,
               "__friction": 10,
@@ -168,13 +223,30 @@
               "__density": 1,
               "__bodyType": 0
             },
+            "__img": "wall.png",
             "__size": [
               65,
-              689
+              667
             ],
             "__ofs": [
               585,
               -44
+            ]
+          },
+          "_7": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_1",
+            "__ofs": [
+              298,
+              -11
             ]
           }
         }

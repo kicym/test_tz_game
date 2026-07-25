@@ -1,6 +1,6 @@
 [
   {
-    "__color": "#28362f",
+    "__color": "#3d5348",
     "name": "win",
     "__alpha": 0.8,
     "__alphaDeep": 0,
@@ -219,7 +219,7 @@
         ],
         "__scaleF": 0,
         "__text": {
-          "__text": "try_again"
+          "__text": "Следущий уровень"
         },
         "__keyframes": {
           "loop": 0,
