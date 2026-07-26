@@ -38,13 +38,23 @@
       768
     ],
     "__childs": {
-      "sky": {
-        "__color": "#7ea2ff",
+      "title": {
         "__size": [
-          1,
-          1,
-          1,
-          1
+          287,
+          100
+        ],
+        "__text": {
+          "__fontsize": 80,
+          "__text": "Level 1",
+          "__symbol_align": 0
+        },
+        "__y": -311
+      },
+      "sky": {
+        "__img": "snowMan.png",
+        "__size": [
+          1234,
+          768
         ]
       },
       "counter": {
@@ -63,11 +73,11 @@
         ]
       },
       "userInputArea": {
-        "__color": "#5f12e9",
+        "__img": "slingshot1.png",
         "sha": 0,
         "sva": 2,
         "__size": [
-          140,
+          118,
           100
         ],
         "__ofs": [
@@ -77,11 +87,14 @@
         ],
         "__childs": {
           "_0": {
-            "__color": "#fb22a0",
             "__rotate": 3.9,
             "__size": [
               25,
               25
+            ],
+            "__ofs": [
+              11,
+              -35
             ],
             "__childs": {
               "rubber": {
@@ -90,8 +103,9 @@
                 "sva": 1,
                 "__size": [
                   148,
-                  18
-                ]
+                  12
+                ],
+                "__x": 8
               }
             }
           }
@@ -103,24 +117,7 @@
           1
         ],
         "__childs": {
-          "_0": {
-            "__physics": {
-              "__isStatic": false,
-              "__friction": 10,
-              "__frictionAir": 1,
-              "__frictionStatic": 50,
-              "__restitution": 0,
-              "__density": 1,
-              "__bodyType": 0
-            },
-            "__img": "block_1",
-            "__ofs": [
-              296,
-              -16
-            ]
-          },
           "ground": {
-            "__color": "#296b22",
             "__physics": {
               "__isStatic": true,
               "__friction": 10,
@@ -134,7 +131,27 @@
               1234,
               211
             ],
-            "__y": 395
+            "__text": {},
+            "__ofs": [
+              1,
+              395
+            ]
+          },
+          "_1": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_1",
+            "__ofs": [
+              300,
+              -140
+            ]
           },
           "_2": {
             "__physics": {
@@ -148,8 +165,8 @@
             },
             "__img": "block_2",
             "__ofs": [
-              299,
-              86
+              297,
+              88
             ]
           },
           "_3": {
@@ -164,8 +181,8 @@
             },
             "__img": "block_3",
             "__ofs": [
-              192,
-              207
+              196,
+              209
             ]
           },
           "_4": {
@@ -180,8 +197,8 @@
             },
             "__img": "block_3",
             "__ofs": [
-              408,
-              207
+              397,
+              209
             ]
           },
           "_5": {
@@ -206,12 +223,12 @@
             "__transformAnchor": false,
             "__text": {},
             "__ofs": [
-              299,
-              223
+              296,
+              225
             ]
           },
           "wall": {
-            "__color": "#296b22",
+            "__color": "#bad5b7",
             "__physics": {
               "__isStatic": true,
               "__friction": 10,
@@ -223,7 +240,7 @@
             },
             "__size": [
               65,
-              689
+              667
             ],
             "__ofs": [
               585,
@@ -242,8 +259,8 @@
             },
             "__img": "block_1",
             "__ofs": [
-              86,
-              223
+              302,
+              -17
             ]
           }
         }
@@ -260,8 +277,20 @@
       768
     ],
     "__childs": {
+      "title": {
+        "__size": [
+          287,
+          100
+        ],
+        "__text": {
+          "__fontsize": 80,
+          "__text": "Level 2",
+          "__symbol_align": 0
+        },
+        "__y": -311
+      },
       "sky": {
-        "__color": 0,
+        "__img": "snowMan.png",
         "__size": [
           1,
           1,
@@ -270,8 +299,7 @@
         ]
       },
       "counter": {
-        "__skewY": -0.017453292519943295,
-        "__color": 0.979,
+        "__color": 0.9765,
         "__size": [
           100,
           29
@@ -286,11 +314,11 @@
         ]
       },
       "userInputArea": {
-        "__color": "#5f12e9",
+        "__img": "slingshot1.png",
         "sha": 0,
         "sva": 2,
         "__size": [
-          140,
+          118,
           100
         ],
         "__ofs": [
@@ -300,11 +328,14 @@
         ],
         "__childs": {
           "_0": {
-            "__color": "#fb22a0",
             "__rotate": 3.9,
             "__size": [
               25,
               25
+            ],
+            "__ofs": [
+              11,
+              -35
             ],
             "__childs": {
               "rubber": {
@@ -313,8 +344,9 @@
                 "sva": 1,
                 "__size": [
                   148,
-                  18
-                ]
+                  12
+                ],
+                "__x": 8
               }
             }
           }
@@ -338,12 +370,11 @@
             },
             "__img": "block_1",
             "__ofs": [
-              296,
-              -16
+              297,
+              -152
             ]
           },
           "ground": {
-            "__color": "#296b22",
             "__physics": {
               "__isStatic": true,
               "__friction": 10,
@@ -371,8 +402,8 @@
             },
             "__img": "block_2",
             "__ofs": [
-              299,
-              86
+              298,
+              80
             ]
           },
           "_3": {
@@ -440,11 +471,247 @@
             },
             "__size": [
               65,
-              689
+              665
             ],
             "__ofs": [
               585,
               -44
+            ]
+          },
+          "_7": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_1",
+            "__ofs": [
+              298,
+              -26
+            ]
+          }
+        }
+      }
+    }
+  }
+]
+,
+"layouts/level_3.json":[
+  {
+    "name": "level_3",
+    "__size": [
+      1234,
+      768
+    ],
+    "__childs": {
+      "title": {
+        "__size": [
+          287,
+          100
+        ],
+        "__text": {
+          "__fontsize": 80,
+          "__text": "Level 3",
+          "__symbol_align": 0
+        },
+        "__y": -311
+      },
+      "sky": {
+        "__img": "snowMan.png",
+        "__size": [
+          1234,
+          671
+        ],
+        "__ofs": [
+          2,
+          -50
+        ]
+      },
+      "counter": {
+        "__color": 0.979,
+        "__size": [
+          100,
+          29
+        ],
+        "__class": "counter",
+        "__text": {
+          "__color": 0
+        },
+        "__ofs": [
+          -514,
+          -362
+        ]
+      },
+      "userInputArea": {
+        "__img": "slingshot1.png",
+        "sha": 0,
+        "sva": 2,
+        "__size": [
+          118,
+          100
+        ],
+        "__ofs": [
+          105,
+          -96,
+          -15
+        ],
+        "__childs": {
+          "_0": {
+            "__rotate": 3.9,
+            "__size": [
+              25,
+              25
+            ],
+            "__ofs": [
+              11,
+              -35
+            ],
+            "__childs": {
+              "rubber": {
+                "__color": "#362207",
+                "sha": 2,
+                "sva": 1,
+                "__size": [
+                  148,
+                  12
+                ],
+                "__x": 8
+              }
+            }
+          }
+        }
+      },
+      "ph_world": {
+        "__size": [
+          1234,
+          768
+        ],
+        "__childs": {
+          "ground": {
+            "__physics": {
+              "__isStatic": true,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__size": [
+              1234,
+              211
+            ],
+            "__ofs": [
+              1,
+              389
+            ]
+          },
+          "block3": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_3",
+            "__ofs": [
+              148,
+              106
+            ]
+          },
+          "wall": {
+            "__color": "#296b22",
+            "__physics": {
+              "__isStatic": true,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__size": [
+              65,
+              667
+            ],
+            "__ofs": [
+              585,
+              -44
+            ]
+          },
+          "block2": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_2",
+            "__ofs": [
+              195,
+              232
+            ]
+          },
+          "block1": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_1",
+            "__ofs": [
+              360,
+              219
+            ]
+          },
+          "block4": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 0
+            },
+            "__img": "block_1",
+            "__ofs": [
+              482,
+              216
+            ]
+          },
+          "_6": {
+            "__physics": {
+              "__isStatic": false,
+              "__friction": 10,
+              "__frictionAir": 1,
+              "__frictionStatic": 50,
+              "__restitution": 0,
+              "__density": 1,
+              "__bodyType": 1
+            },
+            "__img": "block_4",
+            "__size": [
+              126,
+              126
+            ],
+            "__ofs": [
+              251,
+              108
             ]
           }
         }
@@ -674,7 +941,7 @@
         ],
         "__scaleF": 0,
         "__text": {
-          "__text": "try_again"
+          "__text": "Следущий уровень"
         },
         "__keyframes": {
           "loop": 0,
@@ -777,7 +1044,7 @@
 ,
 "build_res/atlas-0.json":[["break_7",1,1,9,9,1],["break_6",1,12,12,9,1],["break_8",1,26,15,11,1],["circle1",12,1,22,22,1],["break_5",1,43,25,20,1],["break_9",1,70,36,30,1],["break_3",23,25,41,32,1],["break_4",1,108,39,39,1],["break_2",1,149,48,39,1],["break_1",1,199,48,45,1],["star",42,68,86,88],["block_3",1,249,74,158],["block_1",77,158,124,121,1],["block_2",1,409,183,83],["block_4",130,1,126,131]]
 ,
-"build_res/opts.json":{"options":{"__disableCache":0,"__disableCacheByVer":0,"__storeChildsAsObject":1,"__supportedLangs":["en","ru"],"__defaultTextProperties":{"__fontface":"Roboto_Thin"},"__upscaleResolution":{"x":1234,"y":768},"__localesDir":"lang/","__baseShadersFolder":"shaders/","__baseLayoutsFolder":"layouts/","__baseParticlesFolder":"vfx/","__baseFontsFolder":"fonts/","__baseConfigsFolder":"conf/","__disablePacking":1},"res":[["locale"],["sound","build_res/sounds.json"],["atlas","build_res/atlas-0.png?","build_res/atlas-0.json?"],["effect","tail.effect.json"],["font",["Roboto-Thin"]],["layout","level_1.json","level_2.json","win.json"],["shaders","base.f","c.f","base.v","part.f","part.v","partnc.f","partnc.v"]],"version":"1.0.0"}
+"build_res/opts.json":{"options":{"__disableCache":0,"__disableCacheByVer":0,"__storeChildsAsObject":1,"__supportedLangs":["en","ru"],"__defaultTextProperties":{"__fontface":"Roboto_Thin"},"__upscaleResolution":{"x":1234,"y":768},"__localesDir":"lang/","__baseShadersFolder":"shaders/","__baseLayoutsFolder":"layouts/","__baseParticlesFolder":"vfx/","__baseFontsFolder":"fonts/","__baseConfigsFolder":"conf/","__disablePacking":1},"res":[["locale"],["sound","build_res/sounds.json"],["atlas","build_res/atlas-0.png?","build_res/atlas-0.json?"],["effect","tail.effect.json"],["font",["Roboto-Thin"]],["layout","level_1.json","level_2.json","level_3.json","win.json"],["shaders","base.f","c.f","base.v","part.f","part.v","partnc.f","partnc.v"]],"version":"1.0.0"}
 ,
 "build_res/sounds.json":{
   "src": [

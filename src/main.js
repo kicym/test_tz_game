@@ -345,7 +345,6 @@ function clearLevel() {
 
     // Очищаем массивы
     blocks = [];
-    breakBlocks = [];
     big_blocks = 0;
     countShots = 0;
 
