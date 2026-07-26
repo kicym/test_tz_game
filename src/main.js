@@ -20,7 +20,6 @@ var starImages = {
 
 
 function looperPostOne(f, delay) {
-    //console.log(4)
     if (f.__posted > 0) {
         f.__posted = _clearTimeout(f.__posted);
     }
@@ -40,7 +39,6 @@ function looperPostOne(f, delay) {
         };
     }
 }
-
 
 
 function relImpactSpeed(bodyA, bodyB) {
@@ -89,7 +87,6 @@ function awakeBlocks() {
 }
 
 function removeBlock(block) {
-    // console.log(3)
     removeFromArray(block, blocks);
     var size = block.__size, v = block.__ph_body.velocity;
 
@@ -115,7 +112,6 @@ function removeBlock(block) {
 
         big_blocks--;
         if (big_blocks === 0) {
-            console.log('hear')
             _setTimeout(() => {
                 show_win();
             }, 1);
@@ -125,7 +121,6 @@ function removeBlock(block) {
             playSound('break_' + randomInt(1, 4), 0, 0, 0.5);
         }
     }
-
 }
 
 function initCollision(body, node, hp) {
@@ -134,7 +129,6 @@ function initCollision(body, node, hp) {
     body.__onCollision = (speed) => {
         var dmg = floor(clamp((speed - 1) * (speed - 2), 0, 100));
         if (dmg && body.__hp) {
-            // consoleLog('damage', dmg);
             body.__hp = mmax(0, body.__hp - dmg);
             if (!body.__hp) {
                 body.__onCollision = 0;
@@ -151,14 +145,12 @@ function show_win() {
 
     playSound('win');
 
-    if (currentLevel <= countLevels) {
+    if (currentLevel < countLevels) {
         showWindow('win', wnd => {
             starMapImagesByCountShots(countShots)
             wnd.__setAliasesData({
                 button: {
                     __onTap() {
-                        console.log(currentLevel);
-                        clearLevel()
                         initLevel(++currentLevel);
                     },
                     __onTapHighlight: 1
@@ -172,17 +164,37 @@ function show_win() {
                 _2: {
                     __img: starImages.third,
                 }
-
-
+            })
+        })
+        return;
+    } else if (currentLevel === countLevels) {
+        currentLevel = 0
+        showWindow('win', wnd => {
+            starMapImagesByCountShots(countShots)
+            wnd.__setAliasesData({
+                button: {
+                    __text: "Начать заново",
+                    __onTap() {
+                        initLevel(++currentLevel);
+                    },
+                    __onTapHighlight: 1
+                },
+                _0: {
+                    __img: starImages.first,
+                },
+                _1: {
+                    __img: starImages.second,
+                },
+                _2: {
+                    __img: starImages.third,
+                }
             })
         })
         return;
     }
 
-    console.log('Выйграли');
     // todo: посчитать очки игрока и выдать звезды
     showWindow('win', wnd => {
-        console.log("Вы выйграли")
         wnd.__setAliasesData({
             button: {
                 __onTap() {
@@ -192,19 +204,13 @@ function show_win() {
                 },
                 __onTapHighlight: 1
             }
-
         })
     })
-
 }
 
 function initLevel(num) {
     clearLevel()
     windowManager.__closeAllWindows();
-    blocks = [];
-    console.log("hi!!!")
-    big_blocks = 0;
-    countShots = 0;
     // добавляем первый уровень на сцену
     level = scene
         .__addChildBox('level_' + num)
@@ -261,16 +267,13 @@ function initLevel(num) {
                     if (bullet.__ph_body) {
                         ph_Body.setVelocity(bullet.__ph_body, velocity);
                     }
-
                     // пуля исчезает через 2 сек
                     _setTimeout(() => {
                         bullet.__removeFromParent();
                     }, 2);
-
                 }
             }
         });
-
 
     _setTimeout(a => {
         level.update(1);
@@ -295,8 +298,8 @@ function initLevel(num) {
             if (body && !body.isStatic) { // this is block
                 node.__needBreaks = 1;
                 big_blocks++;
-                initCollision(body, node, 100);
-                console.log(blocks);
+                var blockHP = num === 1 ? 130 : (num === 2 ? 200 : 250);
+                initCollision(body, node, blockHP);
             }
         });
 
@@ -305,20 +308,25 @@ function initLevel(num) {
 
 function starMapImagesByCountShots(countShots) {
     if (countShots < 2) {
-        starImages.first = 'block_1';
-        starImages.second = 'block_1';
-        starImages.third = 'block_1';
+        starImages.first = '2b50.png';
+        starImages.second = '2b50.png';
+        starImages.third = '2b50.png';
     } else if (countShots < 4) {
-        starImages.second = 'block_1';
-        starImages.third = 'block_1';
+        starImages.first = '2b50.png';
+        starImages.second = 'star';
+        starImages.third = '2b50.png';
+    } else if (countShots < 6) {
+        starImages.first = 'star';
+        starImages.second = 'star';
+        starImages.third = '2b50.png';
     } else {
-        starImages.third = 'block_1';
+        starImages.first = 'star';
+        starImages.second = 'star';
+        starImages.third = 'star';
     }
 }
 
 function clearLevel() {
-    console.log('🧹 Очистка уровня...');
-
     // Функция для удаления всех физических объектов
     function removeAllBodies() {
         if (ph_World) {
@@ -346,14 +354,10 @@ function clearLevel() {
         level.__removeFromParent();
         level = null;
     }
-
-    console.log('✅ Очистка завершена');
 }
-
 
 BUS.__addEventListener(
     __ON_GAME_LOADED, a => {
-        console.log('start')
         initLevel(currentLevel);
         return 1;
     }

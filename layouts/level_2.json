@@ -6,9 +6,20 @@
       768
     ],
     "__childs": {
+      "title": {
+        "__size": [
+          287,
+          100
+        ],
+        "__text": {
+          "__fontsize": 80,
+          "__text": "Level 2",
+          "__symbol_align": 0
+        },
+        "__y": -311
+      },
       "sky": {
-        "__color": "#7ea2ff",
-        "__img": "sky.png",
+        "__img": "snowMan.png",
         "__size": [
           1,
           1,
@@ -17,7 +28,6 @@
         ]
       },
       "counter": {
-        "__skewY": -0.017453292519943295,
         "__color": 0.9765,
         "__size": [
           100,
@@ -33,11 +43,11 @@
         ]
       },
       "userInputArea": {
-        "__color": "#5f12e9",
+        "__img": "slingshot1.png",
         "sha": 0,
         "sva": 2,
         "__size": [
-          140,
+          118,
           100
         ],
         "__ofs": [
@@ -47,11 +57,14 @@
         ],
         "__childs": {
           "_0": {
-            "__color": "#fb22a0",
             "__rotate": 3.9,
             "__size": [
               25,
               25
+            ],
+            "__ofs": [
+              11,
+              -35
             ],
             "__childs": {
               "rubber": {
@@ -60,8 +73,9 @@
                 "sva": 1,
                 "__size": [
                   148,
-                  18
-                ]
+                  12
+                ],
+                "__x": 8
               }
             }
           }
@@ -90,7 +104,6 @@
             ]
           },
           "ground": {
-            "__color": "#d6e7d4",
             "__physics": {
               "__isStatic": true,
               "__friction": 10,
